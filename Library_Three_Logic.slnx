@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="../BookData/BookData.csproj" Id="2ffff738-9b24-4c20-bf42-edf75497efb3" />
-  <Project Path="../BookService/BookService.csproj" Id="6c113055-eba7-4c08-a4c2-8f55338b6e19" />
+  <Project Path="BookData/BookData.csproj" />
+  <Project Path="BookService/BookService.csproj" />
   <Project Path="Book_Logic.csproj" />
 </Solution>
